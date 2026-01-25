@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "the-great-equalizer",
+    "title": "The Great Equalizer: Democratizing Access in the Digital Age",
+    "content": "Education technology is finally delivering on its oldest promise: access. For decades, geography dictated destiny, where a student’s potential was capped by the resources of their local zip code. Today, cloud-based platforms and mobile-first learning modules are shattering those physical boundaries. We are seeing a shift where high-quality STEM curriculums, once locked behind the gates of elite institutions, are now accessible in rural villages and bustling cities alike. The next wave of innovation isn't just about faster software; it's about building the infrastructure of equity, ensuring that talent is the only variable that matters, not location.",
+    "author": "John Doe",
+    "date": "2026-01-20"
+  },
+  {
+    "slug": "beyond-points-and-badges",
+    "title": "Beyond Points and Badges: The Neuroscience of Gamified Learning",
+    "content": "It is easy to dismiss gamification as a superficial layer of gold stars and leaderboards, but beneath the playful interface lies a potent engagement engine rooted in neuroscience. By integrating immediate feedback loops and 'fail-safe' environments, modern EdTech platforms are rewiring how students perceive difficulty. Instead of the fear of a permanent failing grade, learners encounter challenges akin to a difficult video game level—obstacles that invite iteration rather than defeat. This shift triggers the dopamine responses usually reserved for entertainment, transforming the drudgery of rote memorization into an addictive pursuit of mastery.",
+    "author": "Jane Smith",
+    "date": "2026-01-21"
+  }
+]
